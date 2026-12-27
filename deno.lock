@@ -19,7 +19,7 @@
     "npm:@arkenv/core@~1.0.0-rc.2": "1.0.0-rc.4_arktype@2.2.10",
     "npm:@hono/standard-validator@0.4": "0.4.1_@standard-schema+spec@1.1.0_hono@4.13.23",
     "npm:@types/node@^26.6.2": "26.6.11",
-    "npm:arktype@^2.2.0": "2.2.10",
+    "npm:arktype@3": "3.0.11",
     "npm:blake3-jit@^1.1.0": "1.1.1",
     "npm:hono-openapi@^1.3.3": "1.6.0_hono@4.13.23_arktype@2.2.10",
     "npm:hono@^4.13.9": "4.13.23",
@@ -98,7 +98,7 @@
     "@arkenv/core@1.0.0-rc.4_arktype@2.2.10": {
       "integrity": "sha512-KO87DcYqWq1MJEDAx10Mtki9wzeUUeKDDiDhCbU9sp5Zg2U2VxyZcPXd1dv/T55i6gGo0Y9iYni/ksm0kLL6MA==",
       "dependencies": [
-        "arktype"
+        "arktype@2.2.10"
       ]
     },
     "@emnapi/core@2.0.0-beta.2": {
@@ -450,11 +450,11 @@
       "dependencies": [
         "@standard-schema/spec",
         "@types/json-schema",
-        "arktype",
+        "arktype@2.2.10",
         "quansync"
       ],
       "optionalPeers": [
-        "arktype"
+        "arktype@2.2.10"
       ]
     },
     "@standard-community/standard-openapi@0.2.12_@standard-community+standard-json@0.4.1_@standard-schema+spec@1.1.0_arktype@2.2.10_openapi-types@12.1.3_@types+json-schema@7.0.15": {
@@ -462,11 +462,11 @@
       "dependencies": [
         "@standard-community/standard-json",
         "@standard-schema/spec",
-        "arktype",
+        "arktype@2.2.10",
         "openapi-types"
       ],
       "optionalPeers": [
-        "arktype"
+        "arktype@2.2.10"
       ]
     },
     "@standard-schema/spec@1.1.0": {
@@ -500,6 +500,10 @@
         "@ark/util",
         "arkregex"
       ]
+    },
+    "arktype@3.0.11": {
+      "integrity": "sha512-mkhguHJrbhTv6QOT4uJR4u/kvrSS33kpyU5ams9ZOTIQN6Nnv8OP3OjDFNjMd1PJJHsM+UYNqII0CO6t1TEknQ==",
+      "bin": true
     },
     "blake3-jit@1.1.1": {
       "integrity": "sha512-RMR8UTrdhjv9SpR9AtNMqIakyJUKkqj+qj05IA8kRjStJPzNYu4s6PW/RUVd88xiUI1df2gDwA/JGjj/3Ce8eA=="
@@ -648,7 +652,7 @@
       "npm:@arkenv/core@~1.0.0-rc.2",
       "npm:@hono/standard-validator@0.4",
       "npm:@types/node@^26.6.2",
-      "npm:arktype@^2.2.0",
+      "npm:arktype@3",
       "npm:blake3-jit@^1.1.0",
       "npm:hono-openapi@^1.3.3",
       "npm:hono@^4.13.9",

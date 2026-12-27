@@ -30,7 +30,7 @@
     "@std/ulid": "jsr:@std/ulid@^1.0.0",
     "@types/node": "npm:@types/node@^26.6.2",
     "arkenv": "npm:@arkenv/core@~1.0.0-rc.2",
-    "arktype": "npm:arktype@^2.2.0",
+    "arktype": "npm:arktype@^3.0.0",
     "blake3-jit": "npm:blake3-jit@^1.1.0",
     "hono": "npm:hono@^4.13.9",
     "nanoid": "jsr:@sitnik/nanoid@^6.0.1",
