@@ -32,7 +32,7 @@
     "arkenv": "npm:@arkenv/core@~1.0.0-rc.2",
     "arktype": "npm:arktype@^2.2.0",
     "blake3-jit": "npm:blake3-jit@^1.1.0",
-    "hono": "npm:hono@^4.13.9",
+    "hono": "npm:hono@^5.0.0",
     "nanoid": "jsr:@sitnik/nanoid@^6.0.1",
     "oxfmt": "npm:oxfmt@^0.74.0",
     "oxlint": "npm:oxlint@^1.85.0",
