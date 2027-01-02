@@ -46,7 +46,7 @@ jobs:
           egress-policy: "audit"
 
       - name: Setup mise-en-place
-        uses: jdx/mise-action@90f833d396d0cc3674b631d2d225e306476c303a # v5.2.10
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
 
       - name: Save context
         id: ctx
@@ -142,7 +142,7 @@ jobs:
           egress-policy: "audit"
 
       - name: Setup mise-en-place
-        uses: jdx/mise-action@90f833d396d0cc3674b631d2d225e306476c303a # v5.2.10
+        uses: jdx/mise-action@bc30249b41c81d3b2b854c6d75811b645312ae9f # v5.9.1
 
       - name: Setup podman
         env:
